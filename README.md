@@ -51,3 +51,7 @@ MSc Microbiology | Certified in Good Clinical Practice (NIDA) & Clinical Data Ma
 - Monitors site-level Key Risk Indicators—**Data Entry Lag**, **AE Under-Reporting**, and **Query Aging (>14 days)**—aligned with **ICH E6(R3)** risk-based monitoring principles.
 - Automatically classifies clinical trial sites into `HIGH RISK`, `MEDIUM RISK`, or `LOW RISK` thresholds and exports `outputs/rbqm_site_kri_report.csv`.
 - 
+
+### SQL Cross-Domain SDTM Audit (`scripts/sdtm_sql_checks.py`)
+- Uses Python's `sqlite3` and `pandas` to run relational edit checks across `DM` and `AE` tables (`INNER JOIN` temporal checks, `LEFT JOIN` + `GROUP BY` site safety rollups, and `NULL`/blank checks on open SAEs).
+- 
