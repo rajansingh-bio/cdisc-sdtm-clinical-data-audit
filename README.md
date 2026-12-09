@@ -46,3 +46,8 @@ MSc Microbiology | Certified in Good Clinical Practice (NIDA) & Clinical Data Ma
 * **Email:** bisht.23@outlook.com  
 * **Availability:** Open to remote Clinical Data Associate roles, CDM internships, and freelance clinical data cleaning/SDTM audit projects worldwide.
 
+
+### RBQM Site-Level KRI Tracker (`scripts/rbqm_kri_tracker.py`)
+- Monitors site-level Key Risk Indicators—**Data Entry Lag**, **AE Under-Reporting**, and **Query Aging (>14 days)**—aligned with **ICH E6(R3)** risk-based monitoring principles.
+- Automatically classifies clinical trial sites into `HIGH RISK`, `MEDIUM RISK`, or `LOW RISK` thresholds and exports `outputs/rbqm_site_kri_report.csv`.
+- 
